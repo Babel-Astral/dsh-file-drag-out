@@ -35,10 +35,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chiyuhan59-debug/dsh-file-drag-out.git"
+    "url": "git+https://github.com/Babel-Astral/dsh-file-drag-out.git"
   },
-  "homepage": "https://github.com/chiyuhan59-debug/dsh-file-drag-out#readme",
-  "bugs": "https://github.com/chiyuhan59-debug/dsh-file-drag-out/issues",
+  "homepage": "https://github.com/Babel-Astral/dsh-file-drag-out#readme",
+  "bugs": "https://github.com/Babel-Astral/dsh-file-drag-out/issues",
   "keywords": [
     "dsh",
     "dsh-plugin",
