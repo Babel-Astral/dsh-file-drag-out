@@ -1,0 +1,50 @@
+{
+  "name": "dsh-file-drag-out",
+  "version": "1.0.0",
+  "description": "Long-press a file in the DSH desktop window to drag it out into other applications (QQ, WorkBuddy, Explorer, the desktop) through the desktop's native startDrag channel.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "selftest.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-file-drag-out.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-file-drag-out#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-file-drag-out/issues",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "drag",
+    "file",
+    "desktop"
+  ]
+}

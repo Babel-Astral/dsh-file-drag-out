@@ -1,0 +1,8 @@
+# dsh-file-drag-out — bundle patch
+#
+# 插入一行插件条目。本插件没有可调配置：长按阈值、位移阈值都写死在 client.js 里，
+# 需要改手感时改常量即可（HOLD_MS / MOVE_SLOP）。
+
+- insert:
+    - id: dsh-file-drag-out
+      name: dsh-file-drag-out
